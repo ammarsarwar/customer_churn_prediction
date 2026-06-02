@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Project Data (Avoid uploading raw/processed data to GitHub)
+data/raw/*.csv
+data/processed/*.npz
+data/processed/*.joblib
+
+# Model Artifacts (Avoid uploading large binary files to GitHub)
+models/*.joblib
+
+# Uvicorn/FastAPI logs or system files
+*.log
